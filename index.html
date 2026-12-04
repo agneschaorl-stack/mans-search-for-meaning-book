@@ -19,52 +19,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
 </head>
 <body>
   <div class="reading-room">
 
-    <!-- Top Salon Header & Music Controls -->
+    <!-- Top Chapter Navigation Bar -->
     <header class="top-bar">
-      <div class="brand-mark" id="brandHome" title="返回封面">
+      <div class="brand-mark" id="brandHome" title="返回典藏封面">
         <span class="brand-title">活出意義來</span>
-        <span class="brand-sub">Man's Search for Meaning · Book Club Edition</span>
       </div>
-
-      <div class="top-controls">
-        <!-- Chamber Music Dock -->
-        <div class="music-dock" id="musicDock" aria-label="古典室內樂播放器">
-          <button class="music-play-btn" id="musicPlayBtn" aria-label="播放配樂" title="播放 / 暫停配樂 (快捷鍵 M)">
-            <svg id="playIcon" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
-            <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-          </button>
-          <div class="sound-wave" aria-hidden="true">
-            <span></span><span></span><span></span><span></span>
-          </div>
-          <select class="track-select" id="trackSelect" aria-label="選擇背景曲目（三首連續自動輪播）" title="三首樂章連續自動輪播・亦可手動切換">
-            <option value="0">維也納黃昏 · 柔音鋼琴</option>
-            <option value="1">冬日微光 · 大提琴與鋼琴</option>
-            <option value="2">生命之光 · 寧靜弦樂</option>
-          </select>
-          <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.02" value="0.65" aria-label="調整音量" title="調整音量" />
-        </div>
-
-        <!-- Font Size Controls -->
-        <button class="tool-btn" id="fontDownBtn" title="縮小字體">A-</button>
-        <button class="tool-btn" id="fontUpBtn" title="放大字體">A+</button>
-
-        <!-- Chapter Index Drawer Trigger -->
-        <button class="tool-btn" id="tocToggleBtn" title="開啟書籤目錄">
-          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-          <span>書籤目錄</span>
-        </button>
-
-        <!-- Presentation Fullscreen Mode -->
-        <button class="tool-btn" id="fullscreenBtn" title="全螢幕共讀簡報模式">
-          <svg viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-          <span>簡報模式</span>
-        </button>
-      </div>
+      <nav class="chapter-dots" id="chapterDots" aria-label="章節快速跳轉"></nav>
     </header>
 
     <!-- Main Book Stage -->
@@ -145,10 +110,47 @@
       </button>
     </main>
 
-    <!-- Bottom Chapter Navigation Bar -->
+    <!-- Bottom Utility & Music Control Bar -->
     <footer class="bottom-bar">
-      <nav class="chapter-dots" id="chapterDots" aria-label="章節快速跳轉"></nav>
-      <div class="page-status" id="pageStatus">典藏封面 · 00 / 20</div>
+      <div class="bottom-left-meta">
+        <span class="brand-sub-footer">Man's Search for Meaning · Book Club Edition</span>
+        <span class="page-status" id="pageStatus" aria-live="polite"></span>
+      </div>
+
+      <div class="bottom-controls">
+        <!-- Chamber Music Dock -->
+        <div class="music-dock" id="musicDock" aria-label="古典室內樂播放器">
+          <button class="music-play-btn" id="musicPlayBtn" aria-label="播放配樂" title="播放 / 暫停配樂 (快捷鍵 M)">
+            <svg id="playIcon" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+          </button>
+          <div class="sound-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <select class="track-select" id="trackSelect" aria-label="選擇背景曲目（三首連續自動輪播）" title="三首樂章連續自動輪播・亦可手動切換">
+            <option value="0">維也納黃昏 · 柔音鋼琴</option>
+            <option value="1">冬日微光 · 大提琴與鋼琴</option>
+            <option value="2">生命之光 · 寧靜弦樂</option>
+          </select>
+          <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.02" value="0.65" aria-label="調整音量" title="調整音量" />
+        </div>
+
+        <!-- Font Size Controls -->
+        <button class="tool-btn" id="fontDownBtn" title="縮小字體">A-</button>
+        <button class="tool-btn" id="fontUpBtn" title="放大字體">A+</button>
+
+        <!-- Chapter Index Drawer Trigger -->
+        <button class="tool-btn" id="tocToggleBtn" title="開啟書籤目錄">
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>書籤目錄</span>
+        </button>
+
+        <!-- Presentation Fullscreen Mode -->
+        <button class="tool-btn" id="fullscreenBtn" title="全螢幕共讀簡報模式">
+          <svg viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+          <span>簡報模式</span>
+        </button>
+      </div>
     </footer>
 
   </div>
@@ -202,6 +204,6 @@
 
   <script src="js/audio.js?v=4"></script>
   <script src="js/book-data.js?v=5"></script>
-  <script src="js/app.js?v=4"></script>
+  <script src="js/app.js?v=5"></script>
 </body>
 </html>

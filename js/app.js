@@ -137,10 +137,10 @@
       openBookShell.classList.add('hidden');
       prevBtn.disabled = true;
       nextBtn.disabled = false;
-      pageStatus.textContent = `典藏封面 · 00 / ${totalPages}`;
+      pageStatus.textContent = '';
+      pageStatus.classList.add('hidden');
     } else {
       const sp = spreads[currentIndex - 1];
-      coverView.classList.remove('hidden');
       coverView.classList.add('hidden');
       openBookShell.classList.remove('hidden');
 
@@ -172,6 +172,7 @@
           : '點擊右下角或按右鍵翻頁 →';
       }
       pageStatus.textContent = `第 ${sp.leftPageNum}–${sp.rightPageNum} 頁 · 共 ${totalPages} 頁`;
+      pageStatus.classList.remove('hidden');
 
       bindPageInteractions();
     }

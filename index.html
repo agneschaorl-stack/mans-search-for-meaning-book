@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>活出意義來 · 讀書會共讀典藏互動書 | Viktor E. Frankl</title>
+  <meta name="description" content="讀書會共讀《活出意義來》（Man's Search for Meaning）互動式典藏書本網頁：作者生平、集中營歷程、意義治療法、獨特價值、日常微光與古典室內樂連續配樂。" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="活出意義來 · 讀書會共讀典藏互動書" />
+  <meta property="og:description" content="維克多·弗蘭克經典導讀：擬真對開書本體驗、意義治療法、共讀沙龍提問與三首古典室內樂連續演奏。" />
+  <meta property="og:url" content="https://agneschaorl-stack.github.io/mans-search-for-meaning-book/" />
+  <meta property="og:image" content="https://agneschaorl-stack.github.io/mans-search-for-meaning-book/assets/images/cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Refined Literary Typography (with graceful offline serif fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <div class="reading-room">
+
+    <!-- Top Salon Header & Music Controls -->
+    <header class="top-bar">
+      <div class="brand-mark" id="brandHome" title="返回封面">
+        <span class="brand-title">活出意義來</span>
+        <span class="brand-sub">Man's Search for Meaning · Book Club Edition</span>
+      </div>
+
+      <div class="top-controls">
+        <!-- Chamber Music Dock -->
+        <div class="music-dock" id="musicDock" aria-label="古典室內樂播放器">
+          <button class="music-play-btn" id="musicPlayBtn" aria-label="播放配樂" title="播放 / 暫停配樂 (快捷鍵 M)">
+            <svg id="playIcon" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+          </button>
+          <div class="sound-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <select class="track-select" id="trackSelect" aria-label="選擇背景曲目（三首連續自動輪播）" title="三首樂章連續自動輪播・亦可手動切換">
+            <option value="0">維也納黃昏 · 柔音鋼琴</option>
+            <option value="1">冬日微光 · 大提琴與鋼琴</option>
+            <option value="2">生命之光 · 寧靜弦樂</option>
+          </select>
+          <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.02" value="0.65" aria-label="調整音量" title="調整音量" />
+        </div>
+
+        <!-- Font Size Controls -->
+        <button class="tool-btn" id="fontDownBtn" title="縮小字體">A-</button>
+        <button class="tool-btn" id="fontUpBtn" title="放大字體">A+</button>
+
+        <!-- Chapter Index Drawer Trigger -->
+        <button class="tool-btn" id="tocToggleBtn" title="開啟書籤目錄">
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>書籤目錄</span>
+        </button>
+
+        <!-- Presentation Fullscreen Mode -->
+        <button class="tool-btn" id="fullscreenBtn" title="全螢幕共讀簡報模式">
+          <svg viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+          <span>簡報模式</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Book Stage -->
+    <main class="book-stage">
+      <!-- Left Page Turn Arrow -->
+      <button class="stage-nav-btn prev" id="prevBtn" aria-label="上一頁" title="上一頁 (←)">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+
+      <!-- SPREAD 0: Closed Collector's Hardcover Edition -->
+      <section class="cover-presentation" id="coverView" aria-label="典藏封面">
+        <div class="hardcover-object" id="hardcoverTrigger" role="button" tabindex="0" aria-label="點擊翻開《活出意義來》">
+          <div class="hardcover-inner-frame">
+            <div class="cover-edition-tag">BOOK CLUB COLLECTOR'S EDITION</div>
+            <div class="cover-plate-wrap">
+              <img src="assets/images/cover.jpg" alt="黎明金光穿透阿爾卑斯雲層的典藏封面攝影" />
+            </div>
+            <div class="cover-title-block">
+              <h1>活出意義來</h1>
+              <div class="cover-en">Man's Search for Meaning</div>
+            </div>
+            <div class="cover-author-line">維克多·弗蘭克 著 · 讀書會共讀特輯</div>
+          </div>
+        </div>
+
+        <div class="cover-welcome">
+          <div class="welcome-kicker">VIENNA SALON · 讀書會共讀專刊</div>
+          <h2>當世界奪走一切外在依憑，<br>是什麼讓人仍選擇對生命說「是」？</h2>
+          <p>
+            這是一本以紙本書頁形式呈現的互動共讀特輯。我們將沿著維克多·弗蘭克醫師的生命軌跡，走進奧斯威辛的寒冬與維也納的書齋，細讀<strong>「意義治療法」</strong>的深邃智慧，看見這部經典何以超越一般勵志書，並在今日的焦慮時代裡，為我們點亮一盞溫柔而堅定的光。
+          </p>
+          <blockquote class="welcome-quote">
+            「人可以被剝奪一切，唯獨最後一項自由無法被奪走——在任何既定的處境中，選擇自己態度的自由。」
+            <cite>— Viktor E. Frankl · 1905–1997</cite>
+          </blockquote>
+          <div class="cover-actions">
+            <button class="btn-open-book" id="openWithMusicBtn">
+              <span>翻開此書・伴隨配樂共讀</span>
+              <span>→</span>
+            </button>
+            <button class="btn-open-silent" id="openSilentBtn">靜默翻閱</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPREADS 1–9: Open Double-Page Hardcover Book -->
+      <section class="open-book-shell hidden" id="openBookShell" aria-label="翻開的書頁">
+        <div class="silk-ribbon" id="silkRibbon" title="點擊拉開書籤目錄"></div>
+
+        <div class="book-spread" id="bookSpread">
+          <!-- Left Page -->
+          <article class="book-page left-page">
+            <div class="page-running-header" id="leftRunningHeader"></div>
+            <div class="page-body" id="leftPageBody"></div>
+            <div class="page-footer">
+              <span class="page-number" id="leftPageNum">01</span>
+              <span>← 點擊左下角或按左鍵回翻</span>
+            </div>
+            <div class="page-corner-hint" id="leftCornerHint" title="回上一頁"></div>
+          </article>
+
+          <!-- Right Page -->
+          <article class="book-page right-page">
+            <div class="page-running-header" id="rightRunningHeader"></div>
+            <div class="page-body" id="rightPageBody"></div>
+            <div class="page-footer">
+              <span id="rightFooterHint">點擊右下角或按右鍵翻頁 →</span>
+              <span class="page-number" id="rightPageNum">02</span>
+            </div>
+            <div class="page-corner-hint" id="rightCornerHint" title="翻下一頁"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Right Page Turn Arrow -->
+      <button class="stage-nav-btn next" id="nextBtn" aria-label="下一頁" title="下一頁 (→)">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </main>
+
+    <!-- Bottom Chapter Navigation Bar -->
+    <footer class="bottom-bar">
+      <nav class="chapter-dots" id="chapterDots" aria-label="章節快速跳轉"></nav>
+      <div class="page-status" id="pageStatus">典藏封面 · 00 / 20</div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-out Bookmark Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bookmark-drawer" id="bookmarkDrawer" aria-label="書籤目錄">
+    <div class="drawer-header">
+      <h3>❦ 書籤目錄</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="關閉目錄">&times;</button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <p style="font-size:0.75rem; color:#9c8d7a; margin-top:14px; line-height:1.6;">
+      快捷鍵提示：<code>←</code> / <code>→</code> 翻頁・<code>M</code> 切換古典配樂・<code>ESC</code> 關閉目錄
+    </p>
+  </aside>
+
+  <!-- Literary Book Note Modal (for Recommended Reading Cards on p. 19) -->
+  <div class="book-modal-backdrop" id="bookModalBackdrop" aria-hidden="true">
+    <div class="book-modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+      <div class="book-modal-header">
+        <div>
+          <div class="book-modal-kicker">❦ 延伸共讀・藏書小箋</div>
+          <h3 id="bookModalTitle"></h3>
+          <div class="book-modal-en" id="bookModalEn"></div>
+        </div>
+        <button class="book-modal-close" id="bookModalClose" aria-label="關閉簡介">&times;</button>
+      </div>
+      <div class="book-modal-meta" id="bookModalMeta"></div>
+      <div class="book-modal-body">
+        <div class="bm-section">
+          <h4>本書核心脈絡</h4>
+          <p id="bookModalSummary"></p>
+        </div>
+        <div class="bm-section">
+          <h4>與《活出意義來》的對話</h4>
+          <p id="bookModalConnection"></p>
+        </div>
+        <blockquote class="pull-quote" id="bookModalQuote" style="margin:12px 0;"></blockquote>
+        <div class="bm-note" id="bookModalReaderNote"></div>
+      </div>
+      <div class="book-modal-footer">
+        <div class="bm-switcher" id="bookModalSwitcher"></div>
+        <button class="tab-pill active" id="bookModalDoneBtn">返回書頁</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Status Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/audio.js?v=4"></script>
+  <script src="js/book-data.js?v=5"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

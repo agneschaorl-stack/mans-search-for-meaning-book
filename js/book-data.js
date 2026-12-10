@@ -5,75 +5,23 @@
  */
 window.BOOK_SPREADS = [
   // =========================================================================
-  // SPREAD 1 (pp. 01 - 02): 序章與目錄 · 為何這本書如此重要？
+  // SPREAD 1 (pp. 01 - 02): 目錄 · 卷首扉頁與全書目錄
   // =========================================================================
   {
-    id: 'why-it-matters',
-    shortLabel: '序 · 為何重要',
-    chapterTitle: '序章 · 為何這本書重要',
-    enHeader: 'Prologue · Enduring Significance',
+    id: 'contents',
+    shortLabel: '目錄',
+    chapterTitle: '卷首扉頁 · 全書目錄',
+    enHeader: 'Contents · Collector’s Reading Guide',
     leftPageNum: '01',
     rightPageNum: '02',
     leftHTML: `
-      <div class="chapter-kicker">卷首目錄 · CONTENTS</div>
+      <div class="chapter-kicker">卷首扉頁 · FRONTISPIECE</div>
       <h2 class="page-title">活出意義來</h2>
-      <div class="page-subtitle">Man's Search for Meaning · 共讀典藏導讀</div>
-      <p style="font-size:0.86em; color:var(--ink-secondary); margin-bottom:10px;">
-        點擊以下任一章節即可直接翻頁，亦可使用鍵盤左右方向鍵（← / →）或點擊書頁邊角優雅翻閱。
+      <div class="page-subtitle">Man's Search for Meaning · 讀書會共讀典藏版</div>
+      <p class="lead-drop">
+        一九四六年，奧地利精神科醫師維克多·弗蘭克走出納粹集中營的廢墟，在短短九天內口述完成了這部震撼世界的生命見證。八十年來，它始終提醒著每一位讀者：即使在最幽暗的時刻，人依然保有為生命賦予意義的自由。
       </p>
-      <ul class="toc-list">
-        <li class="toc-item" data-goto="1">
-          <span class="toc-num">序</span>
-          <span class="toc-name">為何這本書歷久彌新、如此重要？</span>
-          <span class="toc-pg">01–02</span>
-        </li>
-        <li class="toc-item" data-goto="2">
-          <span class="toc-num">壹</span>
-          <span class="toc-name">作者本身：維克多·弗蘭克的傳奇一生</span>
-          <span class="toc-pg">03–04</span>
-        </li>
-        <li class="toc-item" data-goto="3">
-          <span class="toc-num">貳</span>
-          <span class="toc-name">故事內容（上）：集中營的三階段心理歷程</span>
-          <span class="toc-pg">05–06</span>
-        </li>
-        <li class="toc-item" data-goto="4">
-          <span class="toc-num">貳</span>
-          <span class="toc-name">故事內容（下）：煉獄中照亮人性的經典時刻</span>
-          <span class="toc-pg">07–08</span>
-        </li>
-        <li class="toc-item" data-goto="5">
-          <span class="toc-num">參</span>
-          <span class="toc-name">意義治療法（上）：靈魂的第三條道路與三途徑</span>
-          <span class="toc-pg">09–10</span>
-        </li>
-        <li class="toc-item" data-goto="6">
-          <span class="toc-num">參</span>
-          <span class="toc-name">意義治療法（下）：悲劇性樂觀與臨床技法</span>
-          <span class="toc-pg">11–12</span>
-        </li>
-        <li class="toc-item" data-goto="7">
-          <span class="toc-num">肆</span>
-          <span class="toc-name">獨特之處：何以超越同類心理與勵志經典？</span>
-          <span class="toc-pg">13–14</span>
-        </li>
-        <li class="toc-item" data-goto="8">
-          <span class="toc-num">伍</span>
-          <span class="toc-name">照進日常的微光：與此刻生活的對話與反思</span>
-          <span class="toc-pg">15–16</span>
-        </li>
-        <li class="toc-item" data-goto="9">
-          <span class="toc-num">陸</span>
-          <span class="toc-name">共讀沙龍：幾則提問</span>
-          <span class="toc-pg">17–18</span>
-        </li>
-        <li class="toc-item" data-goto="10">
-          <span class="toc-num">跋</span>
-          <span class="toc-name">致敬經典・延伸共讀與尾聲</span>
-          <span class="toc-pg">19–20</span>
-        </li>
-      </ul>
-      <div class="stat-grid">
+      <div class="stat-grid" style="margin:14px 0 16px;">
         <div class="stat-card">
           <div class="stat-val">1946</div>
           <div class="stat-lbl">德文初版・作者九天口述完稿</div>
@@ -91,8 +39,84 @@ window.BOOK_SPREADS = [
           <div class="stat-lbl">趙可式、沈錦惠合譯・光啟文化初版引進</div>
         </div>
       </div>
+      <blockquote class="pull-quote">
+        「懂得『為何』而活的人，差不多『任何』痛苦都忍受得住。」
+        <span class="quote-source">—— 尼采（弗蘭克於全書核心反覆引用的精神座標）</span>
+      </blockquote>
+      <p style="font-size:0.82em; color:var(--ink-muted); margin-top:10px;">
+        閱讀指引：點擊右頁任一章節、使用上方導覽列，或按鍵盤 <code>←</code> / <code>→</code> 鍵即可自在翻頁。
+      </p>
     `,
     rightHTML: `
+      <div class="chapter-kicker">全書目錄 · TABLE OF CONTENTS</div>
+      <h2 class="page-title">章節導覽</h2>
+      <div class="page-subtitle">Select any chapter to turn directly to its pages</div>
+      <ul class="toc-list">
+        <li class="toc-item" data-goto="2">
+          <span class="toc-num">序</span>
+          <span class="toc-name">為何這本書歷久彌新、如此重要？</span>
+          <span class="toc-pg">03–04</span>
+        </li>
+        <li class="toc-item" data-goto="3">
+          <span class="toc-num">壹</span>
+          <span class="toc-name">作者本身：維克多·弗蘭克的傳奇一生</span>
+          <span class="toc-pg">05–06</span>
+        </li>
+        <li class="toc-item" data-goto="4">
+          <span class="toc-num">貳</span>
+          <span class="toc-name">故事內容（上）：集中營的三階段心理歷程</span>
+          <span class="toc-pg">07–08</span>
+        </li>
+        <li class="toc-item" data-goto="5">
+          <span class="toc-num">貳</span>
+          <span class="toc-name">故事內容（下）：煉獄中照亮人性的經典時刻</span>
+          <span class="toc-pg">09–10</span>
+        </li>
+        <li class="toc-item" data-goto="6">
+          <span class="toc-num">參</span>
+          <span class="toc-name">意義治療法（上）：靈魂的第三條道路與三途徑</span>
+          <span class="toc-pg">11–12</span>
+        </li>
+        <li class="toc-item" data-goto="7">
+          <span class="toc-num">參</span>
+          <span class="toc-name">意義治療法（下）：悲劇性樂觀與臨床技法</span>
+          <span class="toc-pg">13–14</span>
+        </li>
+        <li class="toc-item" data-goto="8">
+          <span class="toc-num">肆</span>
+          <span class="toc-name">獨特之處：何以超越同類心理與勵志經典？</span>
+          <span class="toc-pg">15–16</span>
+        </li>
+        <li class="toc-item" data-goto="9">
+          <span class="toc-num">伍</span>
+          <span class="toc-name">照進日常的微光：與此刻生活的對話與反思</span>
+          <span class="toc-pg">17–18</span>
+        </li>
+        <li class="toc-item" data-goto="10">
+          <span class="toc-num">陸</span>
+          <span class="toc-name">共讀沙龍：幾則提問</span>
+          <span class="toc-pg">19–20</span>
+        </li>
+        <li class="toc-item" data-goto="11">
+          <span class="toc-num">跋</span>
+          <span class="toc-name">致敬經典・延伸共讀與尾聲</span>
+          <span class="toc-pg">21–22</span>
+        </li>
+      </ul>
+    `
+  },
+
+  // =========================================================================
+  // SPREAD 2 (pp. 03 - 04): 序 · 這本書為何如此重要？
+  // =========================================================================
+  {
+    id: 'why-it-matters',
+    shortLabel: '為何重要',
+    chapterTitle: '序章 · 為何這本書重要',
+    enHeader: 'Prologue · Why This Book Endures',
+    leftPageNum: '03',
+    rightPageNum: '04',
+    leftHTML: `
       <div class="chapter-kicker">時代意義 · SIGNIFICANCE</div>
       <h2 class="page-title">這本書為何如此重要？</h2>
       <div class="page-subtitle">“Trotzdem Ja zum Leben sagen” — 儘管如此，仍對生命說「是」</div>
@@ -107,14 +131,26 @@ window.BOOK_SPREADS = [
       <p>
         戰後八十年後的今天，我們身處物質豐裕、演算法餵養、效率至上的時代，卻比以往更容易陷入焦慮、倦怠與無意義感。弗蘭克早在半世紀前便精準預言：人類真正的危機不再只是「活不下去」，而是<strong>「有活下去的手段，卻找不到活下去的意義」</strong>。
       </p>
-      <div class="section-heading">三、跨越學科與生死的普世燈塔</div>
+    `,
+    rightHTML: `
+      <div class="chapter-kicker">永恆回響 · ENDURING LEGACY</div>
+      <h2 class="page-title">跨越時代與生死的燈塔</h2>
+      <div class="page-subtitle">Why We Read It Together Today</div>
+      <div class="section-heading">三、跨越學科與生死的普世經典</div>
       <p>
-        這本書同時撼動了心理治療、哲學、安寧療護與組織領導學。在華人世界，台灣安寧療護推手趙可式教授與沈錦惠修女於 1967 年將之譯介出版，數十年來陪伴無數病患、家屬與迷惘的靈魂走過生命幽谷。
+        這本書同時撼動了心理治療、存在哲學、安寧療護與組織領導學。在華人世界，台灣安寧療護推手趙可式教授與沈錦惠修女於 1967 年將之譯介出版，數十年來陪伴無數病患、家屬與迷惘的靈魂走過生命幽谷。
       </p>
-      <blockquote class="pull-quote">
+      <div class="section-heading">四、為何特別適合讀書會共讀？</div>
+      <p>
+        每個人在不同人生階段翻開這本書，讀到的句子都不盡相同：順境時它提醒我們莫忘初衷，逆境時它托住我們不至崩墜。透過共讀交換彼此的生命映照，更能看見弗蘭克所言——「每個人的意義皆獨一無二，唯有自己能給出答案」。
+      </p>
+      <blockquote class="pull-quote" style="margin-top:16px;">
         「懂得『為何』而活的人，差不多『任何』痛苦都忍受得住。」
         <span class="quote-source">—— 尼采（弗蘭克於全書核心反覆引用的精神座標）</span>
       </blockquote>
+      <div class="scholar-note" style="margin-top:14px;">
+        <strong>原書名小典故：</strong>1946 年德文初版原名為 <em>...trotzdem Ja zum Leben sagen</em>（《儘管如此，仍對生命說「是」》），直接取自奧地利集中營囚歌的副歌——這份「儘管如此」的勇氣，正是貫穿全書的靈魂主調。
+      </div>
     `
   },
 
@@ -126,8 +162,8 @@ window.BOOK_SPREADS = [
     shortLabel: '壹 · 作者',
     chapterTitle: '壹 · 作者維克多·弗蘭克',
     enHeader: 'Ch. I · Viktor E. Frankl',
-    leftPageNum: '03',
-    rightPageNum: '04',
+    leftPageNum: '05',
+    rightPageNum: '06',
     leftHTML: `
       <figure class="photo-plate portrait-plate">
         <img src="assets/images/author.jpg" alt="維也納精神科醫師與哲學家復古肖像意象">
@@ -177,8 +213,8 @@ window.BOOK_SPREADS = [
     shortLabel: '貳 · 歷程',
     chapterTitle: '貳 · 集中營三階段歷程',
     enHeader: 'Ch. II · Concentration Camp',
-    leftPageNum: '05',
-    rightPageNum: '06',
+    leftPageNum: '07',
+    rightPageNum: '08',
     leftHTML: `
       <figure class="photo-plate">
         <img src="assets/images/camp-dawn.jpg" alt="冬日黎明微光穿透寒霧與木樁的黑白暖調攝影">
@@ -251,8 +287,8 @@ window.BOOK_SPREADS = [
     shortLabel: '貳 · 時刻',
     chapterTitle: '貳 · 照亮人性的經典時刻',
     enHeader: 'Ch. II · Luminous Moments',
-    leftPageNum: '07',
-    rightPageNum: '08',
+    leftPageNum: '09',
+    rightPageNum: '10',
     leftHTML: `
       <div class="chapter-kicker">經典場景 · UNFORGETTABLE SCENES</div>
       <h2 class="page-title">在絕境中看見人性的高度</h2>
@@ -308,8 +344,8 @@ window.BOOK_SPREADS = [
     shortLabel: '參 · 治療法',
     chapterTitle: '參 · 意義治療法與三途徑',
     enHeader: 'Ch. III · Logotherapy',
-    leftPageNum: '09',
-    rightPageNum: '10',
+    leftPageNum: '11',
+    rightPageNum: '12',
     leftHTML: `
       <figure class="photo-plate">
         <img src="assets/images/vienna-desk.jpg" alt="維也納學者木質書桌、手稿筆記本與溫潤黃銅檯燈">
@@ -382,8 +418,8 @@ window.BOOK_SPREADS = [
     shortLabel: '參 · 樂觀',
     chapterTitle: '參 · 臨床技法與悲劇性樂觀',
     enHeader: 'Ch. III · Tragic Optimism',
-    leftPageNum: '11',
-    rightPageNum: '12',
+    leftPageNum: '13',
+    rightPageNum: '14',
     leftHTML: `
       <div class="chapter-kicker">臨床智慧 · CLINICAL TECHNIQUES</div>
       <h2 class="page-title">意義治療的兩大實戰技法</h2>
@@ -444,8 +480,8 @@ window.BOOK_SPREADS = [
     shortLabel: '肆 · 獨特',
     chapterTitle: '肆 · 超越同類的獨特之處',
     enHeader: 'Ch. IV · What Sets It Apart',
-    leftPageNum: '13',
-    rightPageNum: '14',
+    leftPageNum: '15',
+    rightPageNum: '16',
     leftHTML: `
       <div class="chapter-kicker">思想座標 · THREE VIENNESE SCHOOLS</div>
       <h2 class="page-title">維也納心理學三巨頭對照</h2>
@@ -519,11 +555,11 @@ window.BOOK_SPREADS = [
   // =========================================================================
   {
     id: 'practical-help',
-    shortLabel: '伍 · 日常微光',
+    shortLabel: '伍 · 微光',
     chapterTitle: '伍 · 照進日常的微光',
     enHeader: 'Ch. V · Reflections for Everyday Life',
-    leftPageNum: '15',
-    rightPageNum: '16',
+    leftPageNum: '17',
+    rightPageNum: '18',
     leftHTML: `
       <figure class="photo-plate">
         <img src="assets/images/alps-meaning.jpg" alt="金色晨光中的奧地利阿爾卑斯山脊與雲海">
@@ -579,8 +615,8 @@ window.BOOK_SPREADS = [
     shortLabel: '陸 · 沙龍',
     chapterTitle: '陸 · 共讀沙龍',
     enHeader: 'Chapter VI · Book Club Salon',
-    leftPageNum: '17',
-    rightPageNum: '18',
+    leftPageNum: '19',
+    rightPageNum: '20',
     leftHTML: `
       <figure class="photo-plate salon-plate">
         <img src="assets/images/bookclub-salon.jpg?v=2" alt="午後暖陽灑落維也納古典文學沙龍木桌、精裝書與瓷杯">
@@ -614,8 +650,8 @@ window.BOOK_SPREADS = [
     shortLabel: '跋 · 書單',
     chapterTitle: '跋 · 致敬經典與延伸共讀',
     enHeader: 'Epilogue · Further Reading & Colophon',
-    leftPageNum: '19',
-    rightPageNum: '20',
+    leftPageNum: '21',
+    rightPageNum: '22',
     leftHTML: `
       <div class="chapter-kicker">典藏跋文 · FURTHER READING</div>
       <h2 class="page-title">致敬經典・延伸共讀</h2>

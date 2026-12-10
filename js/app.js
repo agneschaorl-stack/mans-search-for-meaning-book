@@ -178,12 +178,23 @@
     }
 
     // Highlight active dot & drawer item
+    let activeDotEl = null;
     document.querySelectorAll('.chapter-dot').forEach((el) => {
-      el.classList.toggle('active', Number(el.dataset.index) === currentIndex);
+      const isActive = Number(el.dataset.index) === currentIndex;
+      el.classList.toggle('active', isActive);
+      if (isActive) activeDotEl = el;
     });
     document.querySelectorAll('.drawer-item').forEach((el) => {
       el.classList.toggle('active', Number(el.dataset.index) === currentIndex);
     });
+
+    // Always start top chapter bar from left edge (封面) on cover, or keep active pill visible
+    if (currentIndex === 0) {
+      chapterDots.scrollLeft = 0;
+      requestAnimationFrame(() => { chapterDots.scrollLeft = 0; });
+    } else if (activeDotEl && activeDotEl.scrollIntoView) {
+      activeDotEl.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+    }
   }
 
   // Bind interactive controls inside dynamically rendered book pages

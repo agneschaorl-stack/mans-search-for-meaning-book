@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>讀書會共讀邀請：《活出意義來》｜ 2027.01.16（六）小樹屋空間</title>
+  <meta name="description" content="給忙碌與迷惘時代的靈魂備忘錄——2027/01/16（六）晚上 6:00 於小樹屋空間共讀《活出意義來》，沒讀完也能來，現場透過互動書導覽一起進入核心。" />
+
+  <!-- Open Graph / LINE Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="讀書會共讀邀請：《活出意義來》｜ 2027.01.16（六）18:00" />
+  <meta property="og:description" content="當外在環境失控時，我們如何守住內心最後一塊選擇的空間？小樹屋空間・向東龍報名。" />
+  <meta property="og:url" content="https://agneschaorl-stack.github.io/mans-search-for-meaning-book/invite.html" />
+  <meta property="og:image" content="https://agneschaorl-stack.github.io/mans-search-for-meaning-book/assets/images/poster-art.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-desk: #14100e;
+      --bg-panel: #1d1612;
+      --paper: #f6efe2;
+      --paper-soft: #efe5d3;
+      --ink: #231d19;
+      --ink-muted: #5d5045;
+      --gold: #a97c38;
+      --gold-light: #d6b372;
+      --burgundy: #7a2c2b;
+      --font-serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', Georgia, serif;
+      --font-en: 'Cormorant Garamond', Garamond, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(169, 124, 56, 0.14), transparent 60%),
+        var(--bg-desk);
+      color: #efe3cf;
+      font-family: var(--font-serif);
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    /* Top Mini Bar */
+    .salon-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid rgba(214, 179, 114, 0.22);
+      flex-wrap: wrap;
+    }
+    .salon-topbar .brand {
+      font-size: 0.9rem;
+      letter-spacing: 0.22em;
+      color: var(--gold-light);
+    }
+    .salon-topbar .top-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ghost-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      border: 1px solid rgba(214, 179, 114, 0.38);
+      background: rgba(246, 239, 226, 0.06);
+      color: #f3e8d6;
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .ghost-btn:hover {
+      background: rgba(214, 179, 114, 0.18);
+      border-color: var(--gold-light);
+    }
+
+    /* Hero Invitation Card */
+    .hero-card {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(214, 179, 114, 0.45);
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 460px;
+      background: #1b1511;
+    }
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20, 15, 12, 0.2) 0%, rgba(20, 15, 12, 0.72) 100%);
+    }
+    .hero-visual-caption {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      z-index: 2;
+      color: #f8efe0;
+      border-top: 1px solid rgba(214, 179, 114, 0.45);
+      padding-top: 12px;
+    }
+    .hero-visual-caption .en {
+      font-family: var(--font-en);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--gold-light);
+    }
+    .hero-visual-caption .meta-mini {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      color: #dfd1bb;
+      margin-top: 3px;
+    }
+
+    .hero-content {
+      padding: 36px 38px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kicker {
+      font-size: 0.76rem;
+      letter-spacing: 0.24em;
+      color: var(--burgundy);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero-content h1 {
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      line-height: 1.35;
+      color: var(--ink);
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+    .hero-subtitle {
+      font-size: 1.02rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 18px;
+      letter-spacing: 0.04em;
+    }
+    .hook-quote {
+      border-left: 3px solid var(--burgundy);
+      background: rgba(169, 124, 56, 0.1);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: #2b211a;
+      border-radius: 0 5px 5px 0;
+    }
+    .hero-desc {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+    .friendly-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(122, 44, 43, 0.09);
+      border: 1px solid rgba(122, 44, 43, 0.25);
+      color: var(--burgundy);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Section Blocks */
+    .section-card {
+      margin-top: 28px;
+      background: rgba(246, 239, 226, 0.96);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 30px 34px;
+      border: 1px solid rgba(214, 179, 114, 0.36);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+    }
+    .section-title {
+      font-size: 1.28rem;
+      color: var(--ink);
+      margin-bottom: 6px;
+      letter-spacing: 0.06em;
+    }
+    .section-en {
+      font-family: var(--font-en);
+      font-style: italic;
+      font-size: 0.96rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    /* 3-Step Salon Flow */
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .flow-box {
+      background: #fbf7ef;
+      border: 1px solid rgba(169, 124, 56, 0.32);
+      border-radius: 6px;
+      padding: 18px 18px 16px;
+    }
+    .flow-time {
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      color: var(--burgundy);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .flow-box h3 {
+      font-size: 1.04rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .flow-box p {
+      font-size: 0.87rem;
+      line-height: 1.72;
+      color: var(--ink-muted);
+    }
+
+    /* Event Logistics & Registration */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .info-item {
+      background: #fbf7ef;
+      border: 1px solid rgba(169, 124, 56, 0.32);
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .info-label {
+      font-size: 0.74rem;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .info-val {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .info-sub {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    /* Primary CTA to the Interactive Book */
+    .book-cta-banner {
+      margin-top: 28px;
+      background: linear-gradient(145deg, #271d17, #19120e);
+      border: 1.5px solid var(--gold);
+      border-radius: 10px;
+      padding: 32px 34px;
+      text-align: center;
+      color: #f6ead6;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.58);
+    }
+    .book-cta-banner .kicker {
+      color: var(--gold-light);
+    }
+    .book-cta-banner h2 {
+      font-size: 1.48rem;
+      color: #fff7e9;
+      margin-bottom: 10px;
+      letter-spacing: 0.06em;
+    }
+    .book-cta-banner p {
+      max-width: 620px;
+      margin: 0 auto 22px;
+      font-size: 0.93rem;
+      color: #d6c7b0;
+    }
+    .cta-btn-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .primary-book-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #b6863c 0%, #865d24 100%);
+      border: 1px solid var(--gold-light);
+      color: #fffaf0;
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), 0 0 26px rgba(182, 134, 60, 0.25);
+      transition: transform 0.25s ease, filter 0.25s ease;
+    }
+    .primary-book-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    /* Hidden copy text toast */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: rgba(34, 24, 18, 0.96);
+      border: 1px solid var(--gold-light);
+      color: #faf0df;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      letter-spacing: 0.06em;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 90;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 840px) {
+      .hero-card { grid-template-columns: 1fr; }
+      .hero-visual { min-height: 290px; max-height: 360px; }
+      .hero-content { padding: 26px 22px; }
+      .flow-grid, .info-grid { grid-template-columns: 1fr; }
+      .section-card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <header class="salon-topbar">
+      <div class="brand">❦ 讀書會共讀邀請 · BOOK CLUB SALON</div>
+      <div class="top-links">
+        <button class="ghost-btn" id="copyPromoBtn">複製 LINE 宣傳文案</button>
+        <a class="ghost-btn" href="./index.html">開啟《活出意義來》典藏電子書 →</a>
+      </div>
+    </header>
+
+    <!-- Hero Invitation -->
+    <section class="hero-card">
+      <div class="hero-visual">
+        <img src="assets/images/poster-art.jpg" alt="溫暖燭光下的維也納讀書會書桌意象" />
+        <div class="hero-visual-caption">
+          <div class="en">Man's Search for Meaning</div>
+          <div class="meta-mini">Viktor E. Frankl · 2027.01.16（六）18:00</div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div>
+          <div class="kicker">冬季共讀沙龍 · 邀請函</div>
+          <h1>活出意義來</h1>
+          <div class="hero-subtitle">給忙碌與迷惘時代的靈魂備忘錄</div>
+
+          <blockquote class="hook-quote">
+            「當外在環境失控時，我們如何守住內心最後一塊選擇的空間？」
+          </blockquote>
+
+          <p class="hero-desc">
+            這是一本不到兩百頁，卻陪伴全球 1,600 萬人走過低谷的薄薄小書。許多人一聽到書中的集中營背景，會擔心它太過沉重；但這場共讀不談枯燥理論，也不只是回顧歷史，而是邀請你一起看見：在資訊喧囂、節奏緊繃的現代生活裡，我們如何重新聽見「生命此刻正在向我提問什麼」，找回屬於自己的溫柔與力量。
+          </p>
+        </div>
+
+        <div class="friendly-badge">
+          ✦ 沒讀完也能來｜現場將透過互動式典藏電子書導覽，帶大家輕鬆進入核心
+        </div>
+      </div>
+    </section>
+
+    <!-- Three-Part Salon Rhythm -->
+    <section class="section-card">
+      <div class="kicker">共讀節奏 · SALON FLOW</div>
+      <h2 class="section-title">一場沒有壓力的三段式深度沙龍</h2>
+      <div class="section-en">故事共鳴 → 觀念翻轉 → 生命對話</div>
+
+      <div class="flow-grid">
+        <article class="flow-box">
+          <div class="flow-time">開場 25 分鐘</div>
+          <h3>一、故事共鳴：先談「人」</h3>
+          <p>
+            走進作者弗蘭克的真實抉擇——放棄美國簽證與十誡大理石碎片、縫在大衣襯裡又在紙片上重寫的手稿。先看見一個有血有肉、真實愛過也痛過的人，建立情感連結。
+          </p>
+        </article>
+
+        <article class="flow-box">
+          <div class="flow-time">中段 35 分鐘</div>
+          <h3>二、觀念翻轉：三個轉念</h3>
+          <p>
+            聚焦書中最貼近日常的三個力量：<strong>「刺激與回應之間三秒的自由」</strong>、<strong>「創造／體驗／態度三途徑」</strong>，以及把提問主詞對調的<strong>「哥白尼式思維逆轉」</strong>。
+          </p>
+        </article>
+
+        <article class="flow-box">
+          <div class="flow-time">尾聲 30–40 分鐘</div>
+          <h3>三、生命對話：回到此刻</h3>
+          <p>
+            伴隨《維也納黃昏》鋼琴配樂，現場抽取互動書裡的「弗蘭克生命提問卡」對談，在傾聽與分享之中，為彼此日常點亮一盞微光。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Time, Venue & Registration -->
+    <section class="section-card">
+      <div class="kicker">聚會資訊 · EVENT DETAILS</div>
+      <h2 class="section-title">時間、地點與報名方式</h2>
+      <div class="section-en">Save the Date &amp; Join Us</div>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-label">活動時間</div>
+          <div class="info-val">2027 / 01 / 16（六）<br>晚上 6:00 準時開始</div>
+          <div class="info-sub">預計進行約 90–120 分鐘</div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-label">聚會地點</div>
+          <div class="info-val">小樹屋空間</div>
+          <div class="info-sub">報名確認後，將另行通知確切教室／門號位置</div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-label">報名方式</div>
+          <div class="info-val">請先向「東龍」報名</div>
+          <div class="info-sub">閱讀進度不拘，誠摯歡迎每一位想一起對話的朋友</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Link to the Collector's Interactive Book -->
+    <section class="book-cta-banner">
+      <div class="kicker">行前預習 · INTERACTIVE EDITION</div>
+      <h2>想先翻開這本書的精彩脈絡嗎？</h2>
+      <p>
+        我們特別為這場讀書會製作了《活出意義來》互動式典藏電子書網頁——內含作者故事、意義治療法導讀、沙龍提問卡與三首古典室內樂配樂，點擊下方即可進入翻閱。
+      </p>
+      <div class="cta-btn-group">
+        <a class="primary-book-btn" href="./index.html">
+          <span>搶先翻閱《活出意義來》典藏互動電子書</span>
+          <span>→</span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const promoText = `【讀書會共讀邀請｜《活出意義來》】
+給忙碌與迷惘時代的靈魂備忘錄 ✨
+
+「當外在環境失控時，我們如何守住內心最後一塊選擇的空間？」
+
+《活出意義來》是一本不到兩百頁，卻陪伴全球 1,600 萬人走過低谷的薄薄小書。
+這一次的讀書會，我們不談枯燥的學術理論，也不讓沉重的歷史壓住討論，而是以「故事共鳴 → 觀念翻轉 → 生命對話」的節奏，一起聊三個最貼近現代生活的主題：
+
+① 先談「人」：作者弗蘭克放棄美國簽證、在紙片上重寫手稿的真實生命故事
+② 三個有感轉念：刺激與回應之間的三秒自由、創造／體驗／態度三途徑、哥白尼式思維逆轉
+③ 生命對話：伴隨古典配樂現場抽題交流，聽見彼此的生活微光
+
+✦ 沒讀完也能來！就算最近太忙沒把書看完也沒關係，現場會透過互動式典藏電子書導覽帶大家輕鬆進入核心。
+
+📅 時間：2027/01/16（六）晚上 6:00
+📍 地點：小樹屋空間（報名後另行通知確切位置）
+🙋 報名：欲參加者請先向「東龍」報名
+
+📖 行前預習｜點入翻閱《活出意義來》典藏互動電子書：
+https://agneschaorl-stack.github.io/mans-search-for-meaning-book/`;
+
+    const copyBtn = document.getElementById('copyPromoBtn');
+    const toast = document.getElementById('toast');
+    let timer = null;
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(promoText);
+        toast.textContent = '已複製完整 LINE 宣傳文案！';
+      } catch {
+        toast.textContent = '請於對話中複製宣傳文案使用';
+      }
+      toast.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove('show'), 2500);
+    });
+  </script>
+</body>
+</html>

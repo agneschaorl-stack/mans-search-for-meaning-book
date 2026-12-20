@@ -16,20 +16,21 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+TC:wght@500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-canvas: #f2ece1;
+      --bg-canvas: #ede6da;
       --paper: #fcfaf5;
       --paper-tint: #f5efe3;
-      --ink-heavy: #151412;
-      --ink-body: #2d2925;
-      --ink-muted: #655c52;
+      --ink-heavy: #12110f;
+      --ink-body: #2c2824;
+      --ink-muted: #62584e;
       --navy: #1d3142;
-      --navy-deep: #142330;
+      --navy-deep: #13222f;
       --vermilion: #8f2d24;
       --gold: #a88240;
+      --gold-light: #e5c687;
       --border-fine: rgba(29, 49, 66, 0.16);
       --font-serif: 'Noto Serif TC', 'Songti TC', Georgia, serif;
       --font-sans: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -39,35 +40,34 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      background:
-        linear-gradient(180deg, #ede5d8 0%, #f5f0e7 42%, #ece4d6 100%);
+      background: linear-gradient(180deg, #ece4d7 0%, #f5f0e7 45%, #ebe2d3 100%);
       color: var(--ink-body);
       font-family: var(--font-serif);
-      line-height: 1.8;
+      line-height: 1.82;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
-      padding: 32px 20px 72px;
+      padding: 28px 20px 72px;
     }
 
-    /* Editorial Top Navigation Bar */
+    /* Editorial Top Navigation */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-      padding-bottom: 16px;
-      margin-bottom: 28px;
-      border-bottom: 2px solid var(--navy);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 2.5px solid var(--navy);
       flex-wrap: wrap;
     }
     .topbar-label {
       font-family: var(--font-sans);
-      font-size: 0.96rem;
-      font-weight: 700;
+      font-size: 1rem;
+      font-weight: 900;
       letter-spacing: 0.14em;
       color: var(--navy);
     }
@@ -87,17 +87,15 @@
       background: transparent;
       color: var(--navy);
       font-family: var(--font-sans);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-decoration: none;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .btn-outline:hover {
-      background: var(--navy);
-      color: #ffffff;
-    }
+    .btn-outline:hover { background: var(--navy); color: #ffffff; }
+
     .btn-solid-mini {
       display: inline-flex;
       align-items: center;
@@ -108,35 +106,88 @@
       background: var(--vermilion);
       color: #ffffff;
       font-family: var(--font-sans);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-decoration: none;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .btn-solid-mini:hover {
-      background: #73221b;
-      border-color: #73221b;
+    .btn-solid-mini:hover { background: #73221b; border-color: #73221b; }
+
+    /* 3-Page Editorial Switcher Tabs */
+    .page-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .page-tab {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 16px;
+      background: rgba(252, 250, 245, 0.78);
+      border: 1.5px solid rgba(29, 49, 66, 0.22);
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.06em;
+      transition: all 0.22s ease;
+    }
+    .page-tab .num {
+      font-family: var(--font-en);
+      font-size: 1.16rem;
+      font-weight: 700;
+      color: var(--vermilion);
+    }
+    .page-tab:hover {
+      background: #ffffff;
+      border-color: var(--navy);
+    }
+    .page-tab.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(29, 49, 66, 0.22);
+    }
+    .page-tab.active .num {
+      color: var(--gold-light);
     }
 
     /* Main Exhibition Sheet */
     .sheet {
       background: var(--paper);
-      border: 1px solid rgba(29, 49, 66, 0.2);
+      border: 1.5px solid rgba(29, 49, 66, 0.22);
       box-shadow: 0 22px 54px rgba(29, 36, 44, 0.1);
       border-radius: 6px;
       overflow: hidden;
     }
 
-    /* Split Editorial Masthead */
+    .dossier-page {
+      display: none;
+      animation: fadeIn 0.28s ease;
+    }
+    .dossier-page.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Page 1: Masthead */
     .hero-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      border-bottom: 1px solid var(--border-fine);
+      border-bottom: 1.5px solid var(--border-fine);
     }
     .hero-text {
-      padding: 44px 44px 40px;
+      padding: 40px 42px 36px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -145,65 +196,63 @@
       display: inline-block;
       align-self: flex-start;
       font-family: var(--font-sans);
-      font-size: 0.9rem;
-      font-weight: 700;
+      font-size: 0.94rem;
+      font-weight: 900;
       letter-spacing: 0.16em;
       color: #ffffff;
       background: var(--navy);
-      padding: 5px 14px;
-      margin-bottom: 18px;
+      padding: 5px 15px;
+      margin-bottom: 16px;
     }
     .book-series {
-      font-size: 1.16rem;
+      font-size: 1.18rem;
       font-weight: 700;
       color: var(--ink-body);
       letter-spacing: 0.06em;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .book-series span {
       color: var(--vermilion);
       font-weight: 900;
     }
     .hero-title {
-      font-size: clamp(2.35rem, 4.4vw, 3.1rem);
+      font-size: clamp(2.45rem, 4.4vw, 3.2rem);
       font-weight: 900;
-      line-height: 1.24;
+      line-height: 1.2;
       color: var(--ink-heavy);
-      letter-spacing: 0.06em;
-      margin-bottom: 10px;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
     }
     .hero-en {
       font-family: var(--font-en);
       font-style: italic;
-      font-size: 1.22rem;
-      font-weight: 600;
+      font-size: 1.24rem;
+      font-weight: 700;
       color: var(--gold);
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       letter-spacing: 0.04em;
     }
     .theme-statement {
       padding: 16px 22px;
       background: var(--paper-tint);
-      border-left: 5px solid var(--vermilion);
-      font-size: clamp(1.32rem, 2.4vw, 1.62rem);
+      border-left: 6px solid var(--vermilion);
+      font-size: clamp(1.36rem, 2.4vw, 1.66rem);
       font-weight: 900;
       color: var(--ink-heavy);
       letter-spacing: 0.06em;
-      line-height: 1.45;
+      line-height: 1.42;
     }
     .theme-statement small {
       display: block;
       margin-top: 4px;
       font-family: var(--font-en);
       font-style: italic;
-      font-size: 0.98rem;
+      font-size: 1rem;
       font-weight: 600;
       color: var(--ink-muted);
-      letter-spacing: 0.04em;
     }
 
     .hero-photo {
-      position: relative;
       min-height: 360px;
       background: #e6dfd2;
     }
@@ -214,27 +263,83 @@
       display: block;
     }
 
-    /* Core Content & Discussion Section */
+    /* Prominent Event Band */
+    .info-band {
+      padding: 36px 44px;
+      background: var(--navy);
+      color: #fcfaf5;
+      border-bottom: 4px solid var(--gold);
+    }
+    .info-band-title {
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      color: var(--gold-light);
+      margin-bottom: 20px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px 32px;
+    }
+    .info-cell {
+      padding-left: 18px;
+      border-left: 4px solid var(--gold-light);
+    }
+    .info-lbl {
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+    .info-val {
+      font-size: 1.44rem;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.4;
+      letter-spacing: 0.04em;
+    }
+    .info-note {
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: #d6e1ea;
+      margin-top: 4px;
+    }
+
+    /* Content Bands (Shared across Pages 1, 2, 3) */
     .content-band {
-      padding: 40px 44px;
+      padding: 38px 44px;
       border-bottom: 1px solid var(--border-fine);
     }
-    .lead-question {
-      font-size: clamp(1.24rem, 2.2vw, 1.48rem);
+    .band-kicker {
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
       font-weight: 900;
-      color: var(--navy);
-      line-height: 1.55;
-      margin-bottom: 14px;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.2em;
+      color: var(--vermilion);
+      margin-bottom: 10px;
     }
-    .lead-sub {
-      font-size: 1.1rem;
+    .band-title {
+      font-size: clamp(1.52rem, 2.8vw, 1.92rem);
+      font-weight: 900;
+      color: var(--ink-heavy);
+      line-height: 1.38;
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+    }
+    .band-lead {
+      font-size: 1.12rem;
       font-weight: 600;
       color: var(--ink-body);
       margin-bottom: 24px;
-      line-height: 1.8;
+      line-height: 1.85;
     }
 
+    /* Discussion Cards */
     .topics-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -242,129 +347,192 @@
     }
     .topic-card {
       background: var(--paper-tint);
-      border: 1.5px solid rgba(29, 49, 66, 0.18);
+      border: 1.5px solid rgba(29, 49, 66, 0.2);
       border-top: 4px solid var(--navy);
       padding: 24px 26px;
       border-radius: 4px;
     }
     .topic-num {
       font-family: var(--font-en);
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       font-weight: 700;
       color: var(--vermilion);
       letter-spacing: 0.12em;
       margin-bottom: 8px;
     }
     .topic-card h3 {
-      font-size: 1.24rem;
+      font-size: 1.28rem;
       font-weight: 900;
       color: var(--ink-heavy);
-      line-height: 1.5;
-      margin-bottom: 8px;
+      line-height: 1.48;
+      margin-bottom: 10px;
     }
     .topic-card p {
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       font-weight: 600;
       color: var(--ink-body);
-      line-height: 1.72;
+      line-height: 1.78;
     }
     .topic-card strong {
       color: var(--vermilion);
       font-weight: 900;
     }
 
-    /* Event Information Band */
-    .info-band {
-      padding: 38px 44px;
-      background: var(--navy);
-      color: #fcfaf5;
-    }
-    .info-band-title {
-      font-family: var(--font-sans);
-      font-size: 0.92rem;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      color: #e4c485;
-      margin-bottom: 22px;
-    }
-    .info-grid {
+    /* Page 2: Why This Book Captivates — Feature Rows & Stats */
+    .stat-strip {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px 28px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
     }
-    .info-cell {
-      padding-left: 16px;
-      border-left: 3px solid #d6b372;
+    .stat-box {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 20px 22px;
+      border-radius: 5px;
+      border-bottom: 4px solid var(--gold-light);
     }
-    .info-lbl {
-      font-family: var(--font-sans);
-      font-size: 0.88rem;
+    .stat-box .val {
+      font-family: var(--font-en);
+      font-size: 2rem;
       font-weight: 700;
-      letter-spacing: 0.18em;
-      color: #e4c485;
+      color: var(--gold-light);
+      line-height: 1.15;
       margin-bottom: 4px;
     }
-    .info-val {
-      font-size: 1.32rem;
-      font-weight: 900;
-      color: #ffffff;
-      line-height: 1.45;
-      letter-spacing: 0.04em;
-    }
-    .info-note {
+    .stat-box .lbl {
       font-family: var(--font-sans);
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: #d3dde5;
-      margin-top: 4px;
-      line-height: 1.55;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: #eef3f7;
     }
 
-    /* E-Book Entry Band */
-    .ebook-band {
-      padding: 36px 44px;
+    .story-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .story-row {
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 18px;
+      padding: 22px 26px;
+      background: var(--paper-tint);
+      border: 1.5px solid rgba(29, 49, 66, 0.18);
+      border-left: 5px solid var(--navy);
+      border-radius: 4px;
+    }
+    .story-idx {
+      font-family: var(--font-en);
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--vermilion);
+      line-height: 1;
+      padding-top: 4px;
+    }
+    .story-row h3 {
+      font-size: 1.26rem;
+      font-weight: 900;
+      color: var(--ink-heavy);
+      margin-bottom: 8px;
+    }
+    .story-row p {
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      line-height: 1.82;
+    }
+
+    /* Page 3: Essence & Insights */
+    .path-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .path-card {
+      background: var(--paper-tint);
+      border: 1.5px solid rgba(29, 49, 66, 0.2);
+      border-top: 5px solid var(--vermilion);
+      padding: 22px 22px 20px;
+      border-radius: 4px;
+    }
+    .path-card .tag {
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .path-card h3 {
+      font-size: 1.24rem;
+      font-weight: 900;
+      color: var(--ink-heavy);
+      margin-bottom: 10px;
+    }
+    .path-card p {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      line-height: 1.75;
+    }
+
+    .insight-quote {
+      padding: 22px 28px;
+      background: #f5efe3;
+      border-left: 6px solid var(--navy);
+      margin-top: 22px;
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--ink-heavy);
+      line-height: 1.7;
+    }
+    .insight-quote cite {
+      display: block;
+      margin-top: 8px;
+      font-style: normal;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-align: right;
+    }
+
+    /* Page Footer Navigation & E-Book CTA */
+    .page-nav-footer {
+      padding: 28px 44px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 16px;
       background: var(--paper);
       flex-wrap: wrap;
     }
-    .ebook-copy h2 {
-      font-size: 1.36rem;
-      font-weight: 900;
-      color: var(--ink-heavy);
-      margin-bottom: 6px;
-      letter-spacing: 0.04em;
-    }
-    .ebook-copy p {
-      font-size: 1.02rem;
-      font-weight: 600;
-      color: var(--ink-muted);
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
     .ebook-btn {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
-      padding: 16px 32px;
+      gap: 10px;
+      padding: 14px 28px;
       border-radius: 4px;
       background: var(--vermilion);
       color: #ffffff;
       font-family: var(--font-sans);
-      font-size: 1.08rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
+      font-size: 1.06rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
       text-decoration: none;
-      box-shadow: 0 10px 24px rgba(143, 45, 36, 0.26);
+      box-shadow: 0 10px 24px rgba(143, 45, 36, 0.24);
       transition: transform 0.2s ease, background 0.2s ease;
-      flex-shrink: 0;
     }
-    .ebook-btn:hover {
-      background: #73221b;
-      transform: translateY(-2px);
-    }
+    .ebook-btn:hover { background: #73221b; transform: translateY(-2px); }
 
-    /* Toast */
     .toast {
       position: fixed;
       bottom: 26px;
@@ -372,11 +540,11 @@
       transform: translateX(-50%) translateY(14px);
       background: var(--navy-deep);
       color: #ffffff;
-      border: 1px solid #d6b372;
+      border: 1px solid var(--gold-light);
       padding: 10px 24px;
       border-radius: 999px;
       font-family: var(--font-sans);
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 700;
       opacity: 0;
       pointer-events: none;
@@ -386,10 +554,12 @@
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     @media (max-width: 820px) {
+      .page-tabs { grid-template-columns: 1fr; gap: 8px; }
       .hero-grid { grid-template-columns: 1fr; }
-      .hero-photo { min-height: 240px; max-height: 300px; order: -1; }
-      .hero-text, .content-band, .info-band, .ebook-band { padding: 28px 22px; }
-      .topics-grid, .info-grid { grid-template-columns: 1fr; }
+      .hero-photo { min-height: 230px; max-height: 280px; order: -1; }
+      .hero-text, .content-band, .info-band, .page-nav-footer { padding: 26px 20px; }
+      .topics-grid, .info-grid, .stat-strip, .path-grid { grid-template-columns: 1fr; }
+      .story-row { grid-template-columns: 1fr; gap: 8px; }
       .ebook-btn { width: 100%; justify-content: center; }
     }
   </style>
@@ -405,92 +575,236 @@
       </div>
     </header>
 
+    <!-- 3-Page Navigation Tabs -->
+    <nav class="page-tabs" aria-label="活動介紹分頁">
+      <button class="page-tab active" data-page="1"><span class="num">01</span><span>活動預告與討論焦點</span></button>
+      <button class="page-tab" data-page="2"><span class="num">02</span><span>為何這本書如此迷人</span></button>
+      <button class="page-tab" data-page="3"><span class="num">03</span><span>本書精華與共讀切入</span></button>
+    </nav>
+
     <main class="sheet">
-      <!-- Masthead -->
-      <section class="hero-grid">
-        <div class="hero-text">
-          <div class="issue-tag">2027.01 共讀分享</div>
-          <div class="book-series">意義治療經典小書<span>《活出意義來》</span></div>
-          <h1 class="hero-title">活出意義來</h1>
-          <div class="hero-en">Man's Search for Meaning · Viktor E. Frankl</div>
-          <div class="theme-statement">
-            「儘管如此，仍對生命說『是』」
-            <small>Trotzdem Ja zum Leben sagen</small>
+
+      <!-- =================================================================
+           PAGE 1: 活動預告與討論焦點
+           ================================================================= -->
+      <div class="dossier-page active" id="page-1">
+        <section class="hero-grid">
+          <div class="hero-text">
+            <div class="issue-tag">2027.01 共讀分享</div>
+            <div class="book-series">意義治療經典小書<span>《活出意義來》</span></div>
+            <h1 class="hero-title">活出意義來</h1>
+            <div class="hero-en">Man's Search for Meaning · Viktor E. Frankl</div>
+            <div class="theme-statement">
+              「儘管如此，仍對生命說『是』」
+              <small>Trotzdem Ja zum Leben sagen</small>
+            </div>
           </div>
-        </div>
-        <div class="hero-photo">
-          <img src="assets/images/invite-gallery.jpg" alt="晨光灑落精裝書與橄欖枝的典雅閱讀靜物" />
-        </div>
-      </section>
+          <div class="hero-photo">
+            <img src="assets/images/invite-gallery.jpg" alt="晨光灑落精裝書與橄欖枝的典雅閱讀靜物" />
+          </div>
+        </section>
 
-      <!-- Core Topics -->
-      <section class="content-band">
-        <h2 class="lead-question">一本不到兩百頁薄薄小書・為何卻能陪伴全球 1,600 萬讀者走過低谷？</h2>
-        <p class="lead-sub">
-          本次讀書會，藉由作者弗蘭克的真實故事，對照現代人的日常與選擇，大家一起來分享討論：
-        </p>
+        <section class="info-band">
+          <div class="info-band-title">活動資訊 · EVENT INFORMATION</div>
+          <div class="info-grid">
+            <div class="info-cell">
+              <div class="info-lbl">分享人</div>
+              <div class="info-val">趙榮琳</div>
+            </div>
+            <div class="info-cell">
+              <div class="info-lbl">時間</div>
+              <div class="info-val">2027 / 1 / 16（六）晚上 6:00</div>
+            </div>
+            <div class="info-cell">
+              <div class="info-lbl">地點</div>
+              <div class="info-val">小樹屋空間</div>
+              <div class="info-note">空間確切位置視報名人數而定，會再個別通知</div>
+            </div>
+            <div class="info-cell">
+              <div class="info-lbl">報名方式</div>
+              <div class="info-val">請私訊東龍</div>
+              <div class="info-note">並請於 1/14 前完成報名</div>
+            </div>
+          </div>
+        </section>
 
-        <div class="topics-grid">
-          <article class="topic-card">
-            <div class="topic-num">TOPIC 01</div>
-            <h3>尋找意義途徑為何？</h3>
-            <p>從作者的親身見證出發，探討人如何在日常工作、情感體驗與面對處境的態度中，發現屬於自己的生命意義。</p>
-          </article>
+        <section class="content-band">
+          <h2 class="band-title">一本不到兩百頁薄薄小書・為何卻能陪伴全球 1,600 萬讀者走過低谷？</h2>
+          <p class="band-lead">
+            本次讀書會，藉由作者弗蘭克的真實故事，對照現代人的日常與選擇，大家一起來分享討論：
+          </p>
 
-          <article class="topic-card">
-            <div class="topic-num">TOPIC 02</div>
-            <h3>哥白尼式思維逆轉</h3>
-            <p>從<strong>「我能向生命要什麼？」</strong>，轉為<strong>「此刻的生命正在向你提問什麼？」</strong></p>
-          </article>
-        </div>
-      </section>
+          <div class="topics-grid">
+            <article class="topic-card">
+              <div class="topic-num">TOPIC 01</div>
+              <h3>意義為何如此重要？尋找意義途徑為何？</h3>
+              <p>理解人為何需要「意義」作為精神支點，並透過具體的日常實踐，看見發現意義的途徑。</p>
+            </article>
+            <article class="topic-card">
+              <div class="topic-num">TOPIC 02</div>
+              <h3>哥白尼式思維逆轉</h3>
+              <p>從<strong>「我能向生命要什麼？」</strong>，轉為<strong>「此刻的生命正在向你提問什麼？」</strong></p>
+            </article>
+          </div>
+        </section>
 
-      <!-- Event Logistics -->
-      <section class="info-band">
-        <div class="info-band-title">活動資訊 · EVENT INFORMATION</div>
-        <div class="info-grid">
-          <div class="info-cell">
-            <div class="info-lbl">分享人</div>
-            <div class="info-val">趙榮琳</div>
+        <footer class="page-nav-footer">
+          <div class="nav-group">
+            <button class="btn-outline" data-goto-page="2">下一頁：02 為何這本書如此迷人 →</button>
+          </div>
+          <a class="ebook-btn" href="./index.html">進入閱讀典藏電子書 →</a>
+        </footer>
+      </div>
+
+      <!-- =================================================================
+           PAGE 2: 為何這本書如此迷人（不同於海報的深度背景）
+           ================================================================= -->
+      <div class="dossier-page" id="page-2">
+        <section class="content-band">
+          <div class="band-kicker">02 · WHY THIS BOOK ENDURES</div>
+          <h2 class="band-title">不是書齋裡的推論，而是極限處境下的真實見證</h2>
+          <p class="band-lead">
+            許多人誤以為《活出意義來》只是一本沉重的歷史回憶錄，或是一般的勵志書。它之所以跨越八十年仍被心理學界、醫學界與各領域讀者反覆重讀，正因它結合了臨床醫師的冷靜洞察與親歷生死的生命重量。
+          </p>
+
+          <div class="stat-strip">
+            <div class="stat-box">
+              <div class="val">9 Days</div>
+              <div class="lbl">1946 年戰後返鄉，僅九天口述完稿</div>
+            </div>
+            <div class="stat-box">
+              <div class="val">1,600 萬+</div>
+              <div class="lbl">全球累積銷量，譯成逾 50 種語言</div>
+            </div>
+            <div class="stat-box">
+              <div class="val">Top 10</div>
+              <div class="lbl">美國國會圖書館評選十大最具影響力書籍</div>
+            </div>
           </div>
 
-          <div class="info-cell">
-            <div class="info-lbl">時間</div>
-            <div class="info-val">2027 / 1 / 16（六）晚上 6:00</div>
+          <div class="story-list">
+            <article class="story-row">
+              <div class="story-idx">01</div>
+              <div>
+                <h3>一塊大理石殘片與放棄的美國簽證</h3>
+                <p>
+                  二戰前夕，弗蘭克已取得赴美簽證，足以獨自離開維也納。在去留之間，他看見父親從被焚毀的猶太會堂瓦礫中撿回的十誡石碑碎片，上頭刻著「當孝敬父母」。他毅然放棄簽證留下陪伴雙親——這份真實的選擇，使他對「自由與責任」的論述格外有分量。
+                </p>
+              </div>
+            </article>
+
+            <article class="story-row">
+              <div class="story-idx">02</div>
+              <div>
+                <h3>縫在大衣襯裡、又在廢紙片上重寫的手稿</h3>
+                <p>
+                  入營時，他將畢生心血手稿縫入大衣內襯卻遭到沒收。後來在致命斑疹傷寒的高燒中，為了對抗昏迷，他在偷來的辦公廢紙片背面用速記一字一句重建書稿。這份「尚未完成的任務」，正是支撐他撐過寒冬的具體力量。
+                </p>
+              </div>
+            </article>
+
+            <article class="story-row">
+              <div class="story-idx">03</div>
+              <div>
+                <h3>超越「求樂」與「求權」的第三維也納學派</h3>
+                <p>
+                  相較於佛洛伊德主張「求樂意志」、阿德勒主張「求權意志」，弗蘭克開創「意義治療學派」，指出人類最深層的內在動力是<strong>「求意義的意志」</strong>。當現代人生活不虞匱乏卻在靜下來時感到空虛，往往不是娛樂太少，而是失去了值得投入的方向。
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="page-nav-footer">
+          <div class="nav-group">
+            <button class="btn-outline" data-goto-page="1">← 上一頁：01 活動預告</button>
+            <button class="btn-outline" data-goto-page="3">下一頁：03 本書精華與共讀切入 →</button>
+          </div>
+          <a class="ebook-btn" href="./index.html">進入閱讀典藏電子書 →</a>
+        </footer>
+      </div>
+
+      <!-- =================================================================
+           PAGE 3: 本書精華與共讀切入
+           ================================================================= -->
+      <div class="dossier-page" id="page-3">
+        <section class="content-band">
+          <div class="band-kicker">03 · CORE ESSENCE &amp; INSIGHTS</div>
+          <h2 class="band-title">從意義治療法到日常選擇：三個最值得共讀的精華</h2>
+          <p class="band-lead">
+            弗蘭克認為，意義不是憑空發明的，而是在與世界互動的過程中被「發現」的。書中清楚整理出三條具體途徑，以及兩項顛覆現代人直覺的心理學觀察：
+          </p>
+
+          <div class="path-grid">
+            <article class="path-card">
+              <div class="tag">PATHWAY 01</div>
+              <h3>創造性價值</h3>
+              <p>透過工作、創作、完成一項具體任務或承擔對他人的責任，向世界付出自己的力量。</p>
+            </article>
+            <article class="path-card">
+              <div class="tag">PATHWAY 02</div>
+              <h3>體驗性價值</h3>
+              <p>透過領受自然之美、藝術、真理，或是深刻地去愛另一個人，看見對方獨一無二的本質。</p>
+            </article>
+            <article class="path-card">
+              <div class="tag">PATHWAY 03</div>
+              <h3>態度性價值</h3>
+              <p>當面對無法改變的命運或失落時，依然保有選擇以尊嚴、勇氣與負責姿態回應的自由。</p>
+            </article>
           </div>
 
-          <div class="info-cell">
-            <div class="info-lbl">地點</div>
-            <div class="info-val">小樹屋空間</div>
-            <div class="info-note">空間確切位置視報名人數而定，會再個別通知</div>
+          <div class="topics-grid">
+            <article class="topic-card">
+              <div class="topic-num">INSIGHT A</div>
+              <h3>幸福無法被直接追逐</h3>
+              <p>
+                弗蘭克提醒：成功與幸福如同睡眠，越緊盯著它強求，越容易失手。唯有把目光從自己身上移開，投入值得關懷的人與事，幸福才會作為<strong>副產品</strong>自然隨之而來。
+              </p>
+            </article>
+            <article class="topic-card">
+              <div class="topic-num">INSIGHT B</div>
+              <h3>以幽默與自我抽離化解焦慮</h3>
+              <p>
+                透過臨床上的<strong>「矛盾意向法」</strong>與自我抽離能力，當我們能對自己的緊張與恐懼拉開一點距離、帶著幽默看待，往往能打破預期性焦慮的惡性循環。
+              </p>
+            </article>
           </div>
 
-          <div class="info-cell">
-            <div class="info-lbl">報名方式</div>
-            <div class="info-val">請私訊東龍</div>
-            <div class="info-note">並請於 1/14 前完成報名</div>
-          </div>
-        </div>
-      </section>
+          <blockquote class="insight-quote">
+            「人可以被剝奪一切，唯獨一件事無法被奪走——人類最後的自由：在任何既定的處境中，選擇自己態度的自由。」
+            <cite>—— 維克多·弗蘭克《活出意義來》</cite>
+          </blockquote>
+        </section>
 
-      <!-- E-Book Entry -->
-      <section class="ebook-band">
-        <div class="ebook-copy">
-          <h2>《活出意義來》典藏互動電子書</h2>
-          <p>收錄作者生平、集中營心理歷程、意義治療法導讀、共讀提問與古典配樂。</p>
-        </div>
-        <a class="ebook-btn" href="./index.html">
-          <span>進入閱讀典藏電子書</span>
-          <span>→</span>
-        </a>
-      </section>
+        <footer class="page-nav-footer">
+          <div class="nav-group">
+            <button class="btn-outline" data-goto-page="2">← 上一頁：02 為何這本書如此迷人</button>
+            <button class="btn-outline" data-goto-page="1">回到 01 活動預告</button>
+          </div>
+          <a class="ebook-btn" href="./index.html">進入閱讀《活出意義來》典藏電子書 →</a>
+        </footer>
+      </div>
+
     </main>
-
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
+    const tabs = document.querySelectorAll('.page-tab');
+    const pages = document.querySelectorAll('.dossier-page');
+
+    function switchPage(num) {
+      tabs.forEach((t) => t.classList.toggle('active', t.dataset.page === String(num)));
+      pages.forEach((p) => p.classList.toggle('active', p.id === `page-${num}`));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    tabs.forEach((t) => t.addEventListener('click', () => switchPage(t.dataset.page)));
+    document.querySelectorAll('[data-goto-page]').forEach((btn) => {
+      btn.addEventListener('click', () => switchPage(btn.dataset.gotoPage));
+    });
+
     const promoText = `讀書會 2027 年元月份活動預告
 
 共讀分享：意義治療經典小書《活出意義來》
@@ -499,7 +813,7 @@
 一本不到兩百頁薄薄小書・為何卻能陪伴全球 1,600 萬讀者走過低谷？
 本次讀書會，藉由作者弗蘭克的真實故事，對照現代人的日常與選擇，大家一起來分享討論：
 
-• 尋找意義途徑為何？
+• 意義為何如此重要？尋找意義途徑為何？
 • 哥白尼式思維逆轉：從「我能向生命要什麼？」，轉為「此刻的生命正在向你提問什麼？」
 
 分享人：趙榮琳
